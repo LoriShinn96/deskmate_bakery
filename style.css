@@ -1,0 +1,136 @@
+body{
+    font-family:Great_vibes;
+    background-color: #774D78;
+    color: mistyrose;
+    margin:0;
+    padding:0;
+}
+header{
+    background-color:#AF8EB1;
+    text-align:center;
+    padding:25px;
+    border-bottom:3px solid black;
+}
+header h1{
+    color: White;
+    font-size:50px;
+    margin:10px;
+}
+header p{
+    color:purple;
+    font-size:30px;
+}
+
+nav{
+    background-color:#B7D0CC;
+    text-align: center;
+    padding:15px;
+}
+nav a{
+    color:black;
+    text-decoration: none;
+    font-size:16px;
+    font-weight:bold;
+    margin:15px;
+}
+nav a:hover{
+    color:black;
+}
+
+
+main{
+    width:90%;
+    margin:25px auto;
+}
+section{
+    background-color:purple;
+    padding:25px;
+    margin-bottom: 25px;
+    border:1px solid pink;
+    border-radius:12px;
+}
+h2{
+    color:white;
+    font-size:40px;
+    text-align:center;
+}
+h3{
+    color:white;
+    font-size:30px;
+
+}
+p{color:#B7D0CC;
+    font-size:20px;
+    line-height:1.6;
+}
+
+.hero{
+    background-image:url("cafe.jpg");
+    background-size:cover;
+    background-position:center;
+    height:300px;
+    padding:30px;
+    text-align:center;
+    border-radius:12px;
+}
+.hero p{
+    color:pink;
+    font-size:18px;
+}
+.grape {
+    width: 220px;
+    height:300px;
+    margin: 12px;
+    border-radius: 12px;
+}
+.strawberry {
+    width: 220px;
+    height:300px;
+    margin: 12px;
+    border-radius: 12px;
+}
+.floral {
+    width: 220px;
+    height:300px;
+    margin: 12px;
+    border-radius: 12px;
+}
+.product-card{
+    text-align:center;
+    border-radius: 25px;
+    padding:25px;
+    background-color: purple;
+    margin-top: 30px;
+}
+.best-seller{
+    text-align:center;
+    color:pink;
+}
+.price{
+    color:white;
+    font-size: 18px;
+    font-weight:bold;
+}
+footer{
+    background-color: purple;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:30px;
+}
+footer p{
+    font-size:14px;
+    color:white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
